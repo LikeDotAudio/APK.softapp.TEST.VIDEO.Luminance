@@ -1,0 +1,10 @@
+{
+  "name": "Luminance Analyzer & Sensitivity Monitor",
+  "icon": "\ud83d\udca1",
+  "group": "Test & Measurement",
+  "subGroup": "Quality & Detection",
+  "description": "Real-time average, minimum, and maximum luminance meter with sensitivity thresholding (Subtle, Normal, Hard) for scene cut detection.",
+  "app": "APK:Softapps/TEST/TEST.VIDEO.Luminance/index.html",
+  "topic": "APK.audio/Test/Luminance",
+  "autostart": false
+}
